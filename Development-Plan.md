@@ -1,4 +1,5 @@
 |Week|Major Work|Milestone|
 |---|---|---|
 |1|Revise the project proposal.<br>Get the project proposal approved.|Revision needed in proposal|
-|2|Get the project proposal approved|Revision needed in proposal|
+|2|Revise the project proposal.<br>Get the project proposal approved.|Revision needed in proposal|
+|3|Design classes for GUI.<br>Add starter code with basic features.|to be added|
