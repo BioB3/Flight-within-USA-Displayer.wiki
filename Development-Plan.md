@@ -2,5 +2,5 @@
 |---|---|---|
 |1|Revise the project proposal.<br>Get the project proposal approved.|Revision needed in proposal|
 |2|Revise the project proposal.<br>Get the project proposal approved.|Revision needed in proposal|
-|3|Design classes for GUI.<br>Add starter code with basic features.|The program can sort the data correctly, but the graphs are not implemented.|
+|3|Design classes for GUI.<br>Add starter code with basic features.|The program can sort the data correctly,<br>but the graphs are not implemented.|
 |4|Update the view.<br>Implement features in the proposal|To be added|
